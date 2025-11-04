@@ -1,0 +1,46 @@
+.password-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #ffffff;
+  border: 1px solid #d7dfe9;
+  border-radius: 8px;
+  width: 260px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.website-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.username,
+.password {
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+  word-break: break-all;
+}
+
+.stars-img {
+  width: 120px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-icon {
+  width: 20px;
+}
